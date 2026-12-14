@@ -4,7 +4,8 @@ I'm finishing my master's in Applied Data Science at the University of Chicago.
 
 I build ML models and love seeing how people end up using them. At ANAROCK that was lead scoring for a sales team, at Rocket Mortgage it's been forecasting missed opportunities, and for my Adobe Research capstone it's getting LLMs to write the way a specific person does and checking whether the output is actually good.
 
-**I'm looking for ML and applied scientist roles starting January 2027.** [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/sameeksha-kini-9a12211b1/)
+**I'm looking for ML and applied scientist roles starting January 2027.** 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/sameeksha-kini-9a12211b1/)
 
 ---
 
