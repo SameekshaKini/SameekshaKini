@@ -4,7 +4,7 @@ I'm finishing my master's in Applied Data Science at the University of Chicago.
 
 I build ML models and love seeing how people end up using them. At ANAROCK that was lead scoring for a sales team, at Rocket Mortgage it's been forecasting missed opportunities, and for my Adobe Research capstone it's getting LLMs to write the way a specific person does and checking whether the output is actually good.
 
-**I'm looking for ML and applied scientist roles starting January 2027.** [LinkedIn](https://www.linkedin.com/in/sameeksha-kini-9a12211b1/)
+**I'm looking for ML and applied scientist roles starting January 2027.** [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/sameeksha-kini-9a12211b1/)
 
 ---
 
@@ -15,6 +15,8 @@ I build ML models and love seeing how people end up using them. At ANAROCK that 
 - **[Spotting AI-generated images](https://github.com/Devanshu1503/CV_project_genimage-detection):** Can a detector trained on one image generator catch fakes from ones it has never seen? A ResNet-50 and CLIP/DINOv2 linear probes, trained on Stable Diffusion 1.4 only, were tested on seven other generators, and CLIP generalized best (0.839 mean AUROC vs 0.728, with bootstrap confidence intervals). Grad-CAM showed what the ResNet actually looks at, and the project caught a JPEG vs PNG shortcut that let a decision tree score 100% from file metadata alone. Augmentation fixed most of the damage from compression and blur. The second half compares SDXL-Turbo and SD-Turbo as generators on realism (KID), prompt match (CLIP) and speed, and how often the detectors catch their fakes.
 
 - **[Clinical knowledge graphs from doctor-patient transcripts](https://github.com/SameekshaKini/clinical-kg-multiagent-pipeline):** A multi-agent pipeline (extractor, completeness sweep, critic, refiner) on Qwen3 and DeepSeek-R1-distill. A fixed schema, a fallback model and BGE-M3 entity merging lifted the composite score against a human-curated graph from 0.562 to 0.822. Built for the UChicago AI + Science Hackathon.
+
+- **[Predicting job failures in a compute cluster](https://github.com/djdhawal/bayesian-failure-prediction-on-cluster-traces)** · Jobs in Google's Borg cluster traces drift through degraded states before they fail, so a row by row classifier misses the path. A Bayesian hidden Markov model with three latent states, written in NumPyro and JAX and fitted with stochastic variational inference on 724 job sequences, learns those regimes from CPU and memory usage alone. Decoded with the forward algorithm and Viterbi, one state holds about 81% of all kill events.
 
 - **[Fraud detection, from CSV to monitored service](https://github.com/jenithapatel/fraud-detection-mlops):** DVC versions the data, an Airflow DAG trains logistic regression, XGBoost and AutoML candidates, and MLflow tracks the runs and keeps the champion in its registry. On 0.17% fraud, class weights beat SMOTE. The model is served with FastAPI in Docker (about 3 ms per transaction), with Prometheus and Evidently watching for drift and GitHub Actions running CI.
 
