@@ -30,14 +30,25 @@ I build ML models and love seeing how people end up using them. At ANAROCK that 
 
 ## Technical Skills
 
-- **Languages & Libraries:** Python, SQL, R, PySpark, PyTorch, scikit-learn, pandas, FastAPI
-- **LLMs & NLP:** RAG (LangChain, FAISS, ChromaDB), multi-agent workflows, LLM-as-judge evaluation, LoRA/QLoRA fine-tuning, distillation, Hugging Face, CLIP
-- **ML & Forecasting:** XGBoost, Random Forest, time series forecasting, walk-forward backtesting, A/B testing, Bayesian methods
-- **MLOps & Cloud:** MLflow, DVC, Feast, Airflow, Docker, GitHub Actions, Prometheus, AWS, GCP, Snowflake, Spark
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?logo=postgresql&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-E25A1C?logo=apachespark&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 
 ---
 
 ## Let's Connect!
 
-- [LinkedIn](https://www.linkedin.com/in/sameeksha-kini-9a12211b1/)
-- ✉️: sameekshakini@gmail.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/sameeksha-kini-9a12211b1/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/SameekshaKini)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sameekshakini@uchicago.edu)
