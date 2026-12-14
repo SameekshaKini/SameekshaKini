@@ -1,8 +1,8 @@
 ## Hi, I'm Sameeksha
 
-I'm finishing my master's in Applied Data Science at the University of Chicago. I like machine learning that ends up in someone's hands, like a sales team deciding who to call first. Before grad school that was lead scoring at ANAROCK, and this year it's been forecasting at Rocket Mortgage.
+I'm finishing my master's in Applied Data Science at the University of Chicago.
 
-Lately I've been drawn to LLMs: how to make a model write the way a specific person does (my Adobe Research capstone, on arXiv and under review at ACL), and how to check that a pipeline is actually right. I also try to be honest in my repos. If a result didn't hold up or an upload got cut off, the README says so.
+I build ML models and love seeing how people end up using them. At ANAROCK that was lead scoring for a sales team, at Rocket Mortgage it's been forecasting missed opportunities, and for my Adobe Research capstone it's getting LLMs to write the way a specific person does and checking whether the output is actually good.
 
 **I'm looking for ML and applied scientist roles starting January 2027.** · [LinkedIn](https://www.linkedin.com/in/sameeksha-kini-9a12211b1/)
 
